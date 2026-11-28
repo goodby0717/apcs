@@ -1,0 +1,5 @@
+a=int(input())
+if a >50:
+    print(a-1)
+elif a <= 50:
+    print(a)
